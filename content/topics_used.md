@@ -9,3 +9,9 @@ The Southeast: Georgia, South Carolina, North Carolina, Florida, Alabama, Tennes
 
 ## Used
 - 2026-12-16 | Castillo de San Marcos, St. Augustine FL | the seashell fort that was never taken (example, not posted)
+- 2026-12-18 | hunley 1864 | Could a submarine sink a warship?
+- 2026-12-19 | lost colony 1587 | Where did a whole English colony go?
+- 2026-12-20 | uss cairo mine | Could a sunk warship rise again?
+- 2026-12-21 | reelfoot quakes | Could an earthquake create a lake?
+- 2026-12-22 | cahaba first capital | A state capital became a ghost town?
+- 2026-12-23 | poverty point ridges | Who built these giant earth ridges?
