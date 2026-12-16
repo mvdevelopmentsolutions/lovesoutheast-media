@@ -8,3 +8,4 @@ Cross-account rule: Love Augusta, Love Georgia and Love Southeast must never run
 The Southeast: Georgia, South Carolina, North Carolina, Florida, Alabama, Tennessee, Mississippi, Virginia, Kentucky, Louisiana, Arkansas. Spread topics across states. Do not repeat a storyline already used on Love Augusta or Love Georgia.
 
 ## Used
+- 2026-12-16 | Castillo de San Marcos, St. Augustine FL | the seashell fort that was never taken (example, not posted)
