@@ -15,3 +15,10 @@ The Southeast: Georgia, South Carolina, North Carolina, Florida, Alabama, Tennes
 - 2026-12-21 | reelfoot quakes | Could an earthquake create a lake?
 - 2026-12-22 | cahaba first capital | A state capital became a ghost town?
 - 2026-12-23 | poverty point ridges | Who built these giant earth ridges?
+- 2026-12-24 | ruby falls 1928 | Who named this underground waterfall?
+- 2026-12-25 | crater of diamonds | Would you keep what you dig up?
+- 2026-12-26 | keys hurricane 1935 | Could a hurricane wipe out a railroad?
+- 2026-12-27 | dismal swamp canal | Who wanted this swamp drained?
+- 2026-12-28 | blackbeards ship | Where did Blackbeard's flagship end up?
+- 2026-12-29 | natchez trace | A 444-mile road built on old paths
+- 2026-12-30 | mammoth cave length | How long is the longest cave?

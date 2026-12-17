@@ -16,3 +16,10 @@ Account: @lovesoutheastusa on Facebook and Instagram.
 | Mon Dec 21 | [Could an earthquake create a lake?](2026-12-21/1-reelfoot-quakes.mp4) |
 | Tue Dec 22 | [A state capital became a ghost town?](2026-12-22/1-cahaba-first-capital.mp4) |
 | Wed Dec 23 | [Who built these giant earth ridges?](2026-12-23/1-poverty-point-ridges.mp4) |
+| Thu Dec 24 | [Who named this underground waterfall?](2026-12-24/1-ruby-falls-1928.mp4) |
+| Fri Dec 25 | [Would you keep what you dig up?](2026-12-25/1-crater-of-diamonds.mp4) |
+| Sat Dec 26 | [Could a hurricane wipe out a railroad?](2026-12-26/1-keys-hurricane-1935.mp4) |
+| Sun Dec 27 | [Who wanted this swamp drained?](2026-12-27/1-dismal-swamp-canal.mp4) |
+| Mon Dec 28 | [Where did Blackbeard's flagship end up?](2026-12-28/1-blackbeards-ship.mp4) |
+| Tue Dec 29 | [A 444-mile road built on old paths](2026-12-29/1-natchez-trace.mp4) |
+| Wed Dec 30 | [How long is the longest cave?](2026-12-30/1-mammoth-cave-length.mp4) |
