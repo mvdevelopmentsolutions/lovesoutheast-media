@@ -22,3 +22,10 @@ The Southeast: Georgia, South Carolina, North Carolina, Florida, Alabama, Tennes
 - 2026-12-28 | blackbeards ship | Where did Blackbeard's flagship end up?
 - 2026-12-29 | natchez trace | A 444-mile road built on old paths
 - 2026-12-30 | mammoth cave length | How long is the longest cave?
+- 2026-12-31 | cape hatteras lighthouse move | Could you move a lighthouse?
+- 2027-01-01 | cumberland falls moonbow | Can a waterfall make a rainbow at night?
+- 2027-01-02 | hot springs federal protection | Why did the government protect hot water?
+- 2027-01-03 | natural bridge virginia 1774 | Who bought a rock bridge?
+- 2027-01-04 | vicksburg siege caves | How did people survive a siege?
+- 2027-01-05 | fort jefferson never finished | Why was this huge fort never finished?
+- 2027-01-06 | horseshoe bend 1814 | A river bend that ended a war?

@@ -23,3 +23,10 @@ Account: @lovesoutheastusa on Facebook and Instagram.
 | Mon Dec 28 | [Where did Blackbeard's flagship end up?](2026-12-28/1-blackbeards-ship.mp4) |
 | Tue Dec 29 | [A 444-mile road built on old paths](2026-12-29/1-natchez-trace.mp4) |
 | Wed Dec 30 | [How long is the longest cave?](2026-12-30/1-mammoth-cave-length.mp4) |
+| Thu Dec 31 | [Could you move a lighthouse?](2026-12-31/1-cape-hatteras-lighthouse-move.mp4) |
+| Fri Jan 1 | [Can a waterfall make a rainbow at night?](2027-01-01/1-cumberland-falls-moonbow.mp4) |
+| Sat Jan 2 | [Why did the government protect hot water?](2027-01-02/1-hot-springs-federal-protection.mp4) |
+| Sun Jan 3 | [Who bought a rock bridge?](2027-01-03/1-natural-bridge-virginia-1774.mp4) |
+| Mon Jan 4 | [How did people survive a siege?](2027-01-04/1-vicksburg-siege-caves.mp4) |
+| Tue Jan 5 | [Why was this huge fort never finished?](2027-01-05/1-fort-jefferson-never-finished.mp4) |
+| Wed Jan 6 | [A river bend that ended a war?](2027-01-06/1-horseshoe-bend-1814.mp4) |
