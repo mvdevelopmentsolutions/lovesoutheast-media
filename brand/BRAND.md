@@ -32,3 +32,6 @@ All branding must be super high resolution, crisp and clear. Render at 2x to 3x 
 - Reel kicker chip: SOUTHERN HISTORY
 - Bio (Instagram and Facebook): The stories that made the South ☀️ History, landmarks and hidden gems from across the Southeast. New reels every day.
 - Hashtags: #SouthernHistory #LoveSoutheast plus up to 3 topical tags. Never more than 5 in total.
+
+## Video footage
+Real video clips are welcome in reels, from free open-license sources only (Wikimedia Commons, public domain archives, Pexels, Pixabay). Always remove the clip's own audio. Full rules: `la/FOOTAGE.md` in pureputt (branch claude/love-augusta).
